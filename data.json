@@ -4727,6 +4727,30 @@
       "studentName": "12-13",
       "content": "לוקה  a Composition Writing  | עליה   Unseen |  |  | ",
       "allText": "29/12/2026 12:32:22 אינסה נוביקוב 12-13 לוקה  a composition writing  עליה   unseen      "
+    },
+    {
+      "timestamp": "29/12/2026 12:48:55",
+      "month": "12/2026",
+      "teacher": "אורי סלע",
+      "studentName": "10-11",
+      "content": "ללא תלמידים |  |  |  | ",
+      "allText": "29/12/2026 12:48:55 אורי סלע 10-11 ללא תלמידים       "
+    },
+    {
+      "timestamp": "29/12/2026 12:49:39",
+      "month": "12/2026",
+      "teacher": "אורי סלע",
+      "studentName": "11-12",
+      "content": "שיר-דמוגרפיה |  |  |  | ",
+      "allText": "29/12/2026 12:49:39 אורי סלע 11-12 שיר-דמוגרפיה       "
+    },
+    {
+      "timestamp": "29/12/2026 12:50:29",
+      "month": "12/2026",
+      "teacher": "אורי סלע",
+      "studentName": "12-13",
+      "content": "שיר-דמוגרפיה |  |  |  | ",
+      "allText": "29/12/2026 12:50:29 אורי סלע 12-13 שיר-דמוגרפיה       "
     }
   ],
   "studentsMapping": {
